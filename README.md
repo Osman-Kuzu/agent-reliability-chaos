@@ -21,7 +21,9 @@ timeout: 1
 invalid: 1
 ```
 
-This MVP injects deterministic labels into a local JSONL transcript and does not run tools.
+## How it works
+
+`chaos.py` reads one JSON object per transcript line and uses the seed to assign each turn a repeatable outcome. User and assistant rows can become `ok` or `timeout`; tool rows can also become `invalid`. The command prints totals for all three outcomes, giving a test fixture a controlled mix of normal and failed turns without executing a tool.
 
 Run the test:
 
@@ -31,4 +33,4 @@ python test_chaos.py
 
 Python standard library only. No model or network access is required.
 
-What is missing is listed in [ROADMAP.md](ROADMAP.md): provider adapters, retry-policy assertions, and failure traces.
+Further work is tracked in [ROADMAP.md](ROADMAP.md).
