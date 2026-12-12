@@ -1,0 +1,4 @@
+{"kind":"user","text":"start"}
+{"kind":"tool","name":"search"}
+{"kind":"assistant","text":"found"}
+{"kind":"tool","name":"write"}
